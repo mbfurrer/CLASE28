@@ -20,7 +20,7 @@ export default function ContactSideBar() {
                         to={`/contact/${contact.id}`}
                         key={contact.id}>
                         <img 
-                        src={contact.profle_picture} 
+                        src={contact.profle_picture}
                         alt={contact.name}
                         style={
                                 {
